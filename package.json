@@ -5,11 +5,12 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest --noStackTrace"
   },
   "jest": {
     "transform": {},
-    "setupFilesAfterEnv": ["<rootDir>/testSetup.js"]
+    "setupFilesAfterEnv": ["<rootDir>/testSetup.js"],
+    "verbose": false
   },
   "author": "",
   "license": "MIT",
