@@ -10,9 +10,8 @@
   },
   "jest": {
     "transform": {},
-    "setupFilesAfterEnv": [
-      "<rootDir>/testSetup.js"
-    ]
+    "setupFilesAfterEnv": ["<rootDir>/testSetup.js"],
+    "verbose": false
   },
   "author": "",
   "license": "MIT",
