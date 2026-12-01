@@ -5,13 +5,13 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest"
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest",
+    "test:coverage": "cross-env NODE_OPTIONS=--experimental-vm-modules jest --coverage"
   },
   "jest": {
     "transform": {},
-    "setupFilesAfterEnv": [
-      "<rootDir>/testSetup.js"
-    ]
+    "setupFilesAfterEnv": ["<rootDir>/testSetup.js"],
+    "verbose": false
   },
   "author": "",
   "license": "MIT",
