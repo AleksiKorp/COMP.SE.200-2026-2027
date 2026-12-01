@@ -12,7 +12,10 @@
     "transform": {},
     "setupFilesAfterEnv": ["<rootDir>/testSetup.js"],
     "verbose": false,
-    "coveragePathIgnorePatterns:": ["/node_modules/", "<rootDir>/src/\\.internal/"]
+    "coveragePathIgnorePatterns": [
+      "/node_modules/",
+      "<rootDir>/src/\\.internal/"
+    ]
   },
   "author": "",
   "license": "MIT",
