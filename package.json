@@ -11,7 +11,11 @@
   "jest": {
     "transform": {},
     "setupFilesAfterEnv": ["<rootDir>/testSetup.js"],
-    "verbose": false
+    "verbose": false,
+    "coveragePathIgnorePatterns": [
+      "/node_modules/",
+      "<rootDir>/src/\\.internal/"
+    ]
   },
   "author": "",
   "license": "MIT",
