@@ -1,5 +1,7 @@
 # Student template
 
+[![Coverage Status](https://coveralls.io/repos/github/AleksiKorp/COMP.SE.200-2026-2027/badge.svg?branch=main)](https://coveralls.io/github/AleksiKorp/COMP.SE.200-2026-2027?branch=main)
+
 ## Purpose of this repository
 
 This is a project template for students participating in Software Testing course
