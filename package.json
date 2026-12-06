@@ -8,9 +8,11 @@
     "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest",
     "test:coverage": "cross-env NODE_OPTIONS=--experimental-vm-modules jest --coverage"
   },
-    "jest": {
+  "jest": {
     "transform": {},
-    "setupFilesAfterEnv": ["<rootDir>/testSetup.js"],
+    "setupFilesAfterEnv": [
+      "<rootDir>/testSetup.js"
+    ],
     "verbose": false,
     "coveragePathIgnorePatterns": [
       "/node_modules/",
@@ -24,5 +26,8 @@
     "jest": "^30.5.2",
     "jest-chain": "^1.1.6",
     "jest-extended": "^7.0.0"
+  },
+  "dependencies": {
+    "@types/jest": "^30.0.0"
   }
 }
