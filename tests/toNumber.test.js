@@ -23,7 +23,7 @@ test("Octal string", () => {
 });
 
 test("Null test", () => {
-    expect(toNumber(null)).toBe(null);
+    expect(toNumber(null)).toBe(0);
 });
 
 test("String test", () => {

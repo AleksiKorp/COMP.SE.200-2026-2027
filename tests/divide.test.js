@@ -3,7 +3,7 @@ import divide from '../src/divide'
 test("Whole number division", () => {
     expect(divide(63,9)).toBe(7)
     expect(divide(10,5)).toBe(2)
-    expect(divide(10,0)).toBe(undefined)
+    expect(divide(10,0)).toBe(Infinity)
 });
 
 test("Decimal number division", () => {

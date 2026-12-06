@@ -25,7 +25,7 @@ test("Position bigger than length", () => {
 });
 
 test("Position negative", () => {
-    expect(() => endsWith("abc", 'c', -3)).toBe(false);
+    expect(endsWith("abc", 'c', -3)).toBe(false);
 });
 
 test("String missing, defaults to empty", () => {
