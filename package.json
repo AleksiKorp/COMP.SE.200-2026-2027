@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest",
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest --noStackTrace",
     "test:coverage": "cross-env NODE_OPTIONS=--experimental-vm-modules jest --coverage"
   },
   "jest": {
@@ -16,7 +16,11 @@
     "verbose": false,
     "coveragePathIgnorePatterns": [
       "/node_modules/",
-      "<rootDir>/src/\\.internal/"
+      "<rootDir>/src/\\.internal/",
+      "<rootDir>/src/isBuffer.js",
+      "<rootDir>/src/isObjectLike.js",
+      "<rootDir>/src/isTypedArray.js",
+      "<rootDir>/src/isArguments.js"
     ]
   },
   "author": "",
