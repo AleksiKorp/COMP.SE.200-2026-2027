@@ -21,13 +21,17 @@ test("Target is a number", () => {
 });
 
 test("Position bigger than length", () => {
-    expect(endsWith("abc", 'c', 4)).toBe(false);
+    expect(endsWith("abc", 'c', 4)).toBe(true);
 });
 
 test("Position negative", () => {
-    expect(() => endsWith("abc", 'c', -3)).toThrow();
+    expect(endsWith("abc", 'c', -3)).toBe(false);
 });
 
 test("String missing, defaults to empty", () => {
-    expect(endsWith('bc')).toBe(false);
+    expect(endsWith('bc')).toBe(true);
+});
+
+test("Test null value", () => {
+    expect(endsWith(null, 'c')).toBe(false);
 });
