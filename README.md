@@ -1,6 +1,6 @@
 # Software Testing Project
 
-[![Coverage Status](https://coveralls.io/repos/github/AleksiKorp/COMP.SE.200-2026-2027/badge.svg?branch=main)](https://coveralls.io/github/AleksiKorp/COMP.SE.200-2026-2027?branch=main)
+[![Coverage Status](https://coveralls.io/repos/github/AleksiKorp/COMP.SE.200-2026-2027/badge.svg?branch=main&v=2)](https://coveralls.io/github/AleksiKorp/COMP.SE.200-2026-2027?branch=main)
 
 A unit-testing project completed for the **COMP.SE.200 Software Testing** course at Tampere University.
 
